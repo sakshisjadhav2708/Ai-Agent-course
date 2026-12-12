@@ -135,28 +135,6 @@ def _configure_llm_client() -> None:
 _configure_llm_client()
 
 
-@cl.set_starters
-async def set_starters():
-    return [
-        cl.Starter(
-            label="Banana calories",
-            message="How many calories are in a medium banana?",
-        ),
-        cl.Starter(
-            label="Full English breakfast",
-            message="How many calories in a full English breakfast?",
-        ),
-        cl.Starter(
-            label="Oatmeal berry bowl",
-            message="Break down the ingredients and calories for an oatmeal bowl with blueberries, banana, and chia seeds.",
-        ),
-        cl.Starter(
-            label="Avocado toast & eggs",
-            message="How many calories are in two slices of whole-grain avocado toast with poached eggs?",
-        ),
-    ]
-
-
 @cl.on_chat_start
 async def on_chat_start():
     session_id = cl.user_session.get("id") or "conversation_history"

@@ -86,7 +86,7 @@ reaction_on_message_received = false
 
 [UI]
 # Name of the assistant.
-name = "NutriGuide"
+name = "Assistant"
 
 default_theme = "light"
 
@@ -95,14 +95,14 @@ default_theme = "light"
 # default_sidebar_state = "open"
 
 # Description of the assistant. This is used for HTML tags.
-description = "Your AI nutrition and calorie assistant powered by food database search and live recipe lookup."
+# description = ""
 
 # Chain of Thought (CoT) display mode. Can be "hidden", "tool_call" or "full".
 cot = "full"
 
 # Specify a CSS file that can be used to customize the user interface.
 # The CSS file can be served from the public directory or via an external link.
-custom_css = "/public/custom.css"
+# custom_css = "/public/test.css"
 
 # Specify additional attributes for a custom CSS file
 # custom_css_attributes = "media=\"print\""
@@ -112,7 +112,7 @@ custom_css = "/public/custom.css"
 # custom_js = "/public/test.js"
 
 # The style of alert boxes. Can be "classic" or "modern".
-alert_style = "modern"
+alert_style = "classic"
 
 # Specify additional attributes for custom JS file
 # custom_js_attributes = "async type = \"module\""
@@ -129,10 +129,10 @@ alert_style = "modern"
 # custom_meta_image_url = "https://chainlit-cloud.s3.eu-west-3.amazonaws.com/logo/chainlit_banner.png"
 
 # Load assistant logo directly from URL.
-logo_file_url = ""
+logo_file_url = "https://static.thenounproject.com/png/3468363-512.png"
 
 # Load assistant avatar image directly from URL.
-default_avatar_file_url = "/public/avatar.svg"
+default_avatar_file_url = ""
 
 # Specify a custom build directory for the frontend.
 # This can be used to customize the frontend code.
